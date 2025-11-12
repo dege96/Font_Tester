@@ -1,0 +1,17 @@
+/* Oceanwide webfont-deklarationer */
+@font-face {
+  font-family: 'Oceanwide';
+  src: url('Oceanwide-Semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Oceanwide';
+  src: url('Oceanwide-SemiboldOblique.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+

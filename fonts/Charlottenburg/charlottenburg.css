@@ -1,0 +1,70 @@
+/* Charlottenburg webfont-deklarationer */
+@font-face {
+  font-family: 'Charlottenburg Classic';
+  src: url('Concept/Charlottenburg-Classic.ttf') format('truetype'),
+       url('Concept/Charlottenburg_W-Classic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg Choices';
+  src: url('Concept/Charlottenburg-Choices.ttf') format('truetype'),
+       url('Concept/Charlottenburg_W-Choices.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg Circles';
+  src: url('Concept/Charlottenburg-Circles.ttf') format('truetype'),
+       url('Concept/Charlottenburg_W-Circles.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg Compressed';
+  src: url('Concept/Charlottenburg-Compressed.ttf') format('truetype'),
+       url('Concept/Charlottenburg_W-Compressed.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* App variants */
+@font-face {
+  font-family: 'Charlottenburg App Classic';
+  src: url('Concept/Charlottenburg_App-Classic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg App Choices';
+  src: url('Concept/Charlottenburg_App-Choices.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg App Circles';
+  src: url('Concept/Charlottenburg_App-Circles.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Charlottenburg App Compressed';
+  src: url('Concept/Charlottenburg_App-Compressed.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+

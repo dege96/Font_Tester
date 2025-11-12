@@ -1,0 +1,14 @@
+/* Hypermarket webfont-deklarationer */
+@font-face {
+  font-family: 'Hypermarket';
+  src: url('hypermarket-regular.eot');
+  src: local('Hypermarket Regular'), local('Hypermarket-Regular'),
+       url('hypermarket-regular.eot?#iefix') format('embedded-opentype'),
+       url('hypermarket-regular.woff2') format('woff2'),
+       url('hypermarket-regular.woff') format('woff'),
+       url('hypermarket-regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+

@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "git": "git add . && git commit -m \"feat: add new content\" && git push"
+  }
+}
+

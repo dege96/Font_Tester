@@ -1,0 +1,222 @@
+/* Code Next webfont-deklarationer */
+/* Using WEB folder for optimal web performance */
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Thin.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Thin.woff') format('woff'),
+       url('CodeNext-Trial-Thin.otf') format('opentype'),
+       url('CodeNext-Trial-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-ThinItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-ThinItalic.woff') format('woff'),
+       url('CodeNext-Trial-ThinItalic.otf') format('opentype'),
+       url('CodeNext-Trial-ThinItalic.ttf') format('truetype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Hairline.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Hairline.woff') format('woff'),
+       url('CodeNext-Trial-Hairline.otf') format('opentype'),
+       url('CodeNext-Trial-Hairline.ttf') format('truetype');
+  font-weight: 50;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-HairlineItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-HairlineItalic.woff') format('woff'),
+       url('CodeNext-Trial-HairlineItalic.otf') format('opentype'),
+       url('CodeNext-Trial-HairlineItalic.ttf') format('truetype');
+  font-weight: 50;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Light.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Light.woff') format('woff'),
+       url('CodeNext-Trial-Light.otf') format('opentype'),
+       url('CodeNext-Trial-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-LightItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-LightItalic.woff') format('woff'),
+       url('CodeNext-Trial-LightItalic.otf') format('opentype'),
+       url('CodeNext-Trial-LightItalic.ttf') format('truetype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Book.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Book.woff') format('woff'),
+       url('CodeNext-Trial-Book.otf') format('opentype'),
+       url('CodeNext-Trial-Book.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-BookItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-BookItalic.woff') format('woff'),
+       url('CodeNext-Trial-BookItalic.otf') format('opentype'),
+       url('CodeNext-Trial-BookItalic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Regular.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Regular.woff') format('woff'),
+       url('CodeNext-Trial-Regular.otf') format('opentype'),
+       url('CodeNext-Trial-Regular.ttf') format('truetype');
+  font-weight: 450;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-RegularItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-RegularItalic.woff') format('woff'),
+       url('CodeNext-Trial-RegularItalic.otf') format('opentype'),
+       url('CodeNext-Trial-RegularItalic.ttf') format('truetype');
+  font-weight: 450;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-SemiBold.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-SemiBold.woff') format('woff'),
+       url('CodeNext-Trial-SemiBold.otf') format('opentype'),
+       url('CodeNext-Trial-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-SemiBoldItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-SemiBoldItalic.woff') format('woff'),
+       url('CodeNext-Trial-SemiBoldItalic.otf') format('opentype'),
+       url('CodeNext-Trial-SemiBoldItalic.ttf') format('truetype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Bold.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Bold.woff') format('woff'),
+       url('CodeNext-Trial-Bold.otf') format('opentype'),
+       url('CodeNext-Trial-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-BoldItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-BoldItalic.woff') format('woff'),
+       url('CodeNext-Trial-BoldItalic.otf') format('opentype'),
+       url('CodeNext-Trial-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-ExtraBold.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-ExtraBold.woff') format('woff'),
+       url('CodeNext-Trial-ExtraBold.otf') format('opentype'),
+       url('CodeNext-Trial-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-ExtraBoldItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-ExtraBoldItalic.woff') format('woff'),
+       url('CodeNext-Trial-ExtraBoldItalic.otf') format('opentype'),
+       url('CodeNext-Trial-ExtraBoldItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Heavy.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Heavy.woff') format('woff'),
+       url('CodeNext-Trial-Heavy.otf') format('opentype'),
+       url('CodeNext-Trial-Heavy.ttf') format('truetype');
+  font-weight: 850;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-HeavyItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-HeavyItalic.woff') format('woff'),
+       url('CodeNext-Trial-HeavyItalic.otf') format('opentype'),
+       url('CodeNext-Trial-HeavyItalic.ttf') format('truetype');
+  font-weight: 850;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-Black.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-Black.woff') format('woff'),
+       url('CodeNext-Trial-Black.otf') format('opentype'),
+       url('CodeNext-Trial-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Code Next';
+  src: url('WEB/CodeNext-Trial-BlackItalic.woff2') format('woff2'),
+       url('WEB/CodeNext-Trial-BlackItalic.woff') format('woff'),
+       url('CodeNext-Trial-BlackItalic.otf') format('opentype'),
+       url('CodeNext-Trial-BlackItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+

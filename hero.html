@@ -9,15 +9,44 @@
   <!-- Länkar samma CSS som index.html för att tillgängliggöra fonter -->
   <link rel="stylesheet" href="fonts/Alpino_Complete/Fonts/WEB/css/alpino.css">
   <link rel="stylesheet" href="fonts/CabinetGrotesk_Complete/Fonts/WEB/css/cabinet-grotesk.css">
-  <link rel="stylesheet" href="fonts/ClashDisplay_Complete/Fonts/WEB/css/clash-display.css">
   <link rel="stylesheet" href="fonts/Poppins_Complete/Fonts/WEB/css/poppins.css">
   <link rel="stylesheet" href="fonts/Satoshi_Complete/Fonts/WEB/css/satoshi.css">
   <link rel="stylesheet" href="fonts/Switzer_Complete/Fonts/WEB/css/switzer.css">
-  <link rel="stylesheet" href="fonts/Zodiak_Complete/Fonts/WEB/css/zodiak.css">
+  <link rel="stylesheet" href="fonts/_Serif/Zodiak_Complete/Fonts/WEB/css/zodiak.css">
   <link rel="stylesheet" href="fonts/oceanwide-webfont/style.css">
   <link rel="stylesheet" href="fonts/SpoofFamily_OTF_TTF_TRIAL/web.css">
   <link rel="stylesheet" href="fonts/Biennale/web.css">
+  <link rel="stylesheet" href="fonts/_Serif/EB_Garamond/static/eb-garamond.css">
+  <link rel="stylesheet" href="fonts/aVANTE/avante.css">
+  <link rel="stylesheet" href="fonts/calibre/calibre.css">
+  <link rel="stylesheet" href="fonts/Hanken_Grotesk/hanken-grotesk.css">
+  <link rel="stylesheet" href="fonts/oceanwide/oceanwide.css">
+  <link rel="stylesheet" href="fonts/kollektif/kollektif.css">
+  <link rel="stylesheet" href="fonts/verve/verve.css">
+  <link rel="stylesheet" href="fonts/stretch_pro/stretch-pro.css">
+  <link rel="stylesheet" href="fonts/cygre_default/cygre.css">
+  <link rel="stylesheet" href="fonts/futura/futura.css">
+  <link rel="stylesheet" href="fonts/the_bold_font/the-bold-font.css">
+  <link rel="stylesheet" href="fonts/royale-couture-font/royale-couture.css">
+  <link rel="stylesheet" href="fonts/marons/marons.css">
+  <link rel="stylesheet" href="fonts/hypermarket/hypermarket.css">
+  <link rel="stylesheet" href="fonts/Futura PT/futura-pt.css">
+  <link rel="stylesheet" href="fonts/Open_Sans/open-sans.css">
+  <link rel="stylesheet" href="fonts/lemon_milk/lemon-milk.css">
+  <link rel="stylesheet" href="fonts/Charlottenburg/charlottenburg.css">
+  <link rel="stylesheet" href="fonts/Chonk/chonk.css">
+  <link rel="stylesheet" href="fonts/code_next/code-next.css">
+  <link rel="stylesheet" href="fonts/player-sans-mono-master/player-sans-mono.css">
+  <link rel="stylesheet" href="fonts/Greycliff-CF/greycliff-cf.css">
+  <link rel="stylesheet" href="fonts/made_outer_sans/made-outer-sans.css">
+  <link rel="stylesheet" href="fonts/megabold-1-0/megabold.css">
+  <link rel="stylesheet" href="fonts/media-sans/media-sans.css">
+  <link rel="stylesheet" href="fonts/tt_interphases_pro/tt-interphases-pro.css">
+  <link rel="stylesheet" href="fonts/Ordina/ordina.css">
+  <link rel="stylesheet" href="fonts/Proxima Nova/proxima-nova.css">
+  <link rel="stylesheet" href="fonts/Dexa-Pro-Sans-Font-Family/dexa-pro.css">
   <style>
+
   @font-face {
     font-family: 'Plakat';
     src:  url('fonts/webfonts_Plakat/Plakat.ttf.woff') format('woff'),
@@ -167,11 +196,20 @@
     const heroCta = document.getElementById('heroCta');
 
     const FALLBACK_FONT_NAMES = [
-      'Alpino-Variable','CabinetGrotesk-Variable','ClashDisplay-Variable','Poppins-Variable','Satoshi-Variable','Switzer-Variable','Zodiak-Variable',
-      'Alpino-Regular','CabinetGrotesk-Regular','ClashDisplay-Regular','Poppins-Regular','Satoshi-Regular','Switzer-Regular','Zodiak-Regular',
+      'Alpino-Variable','CabinetGrotesk-Variable','Poppins-Variable','Satoshi-Variable','Switzer-Variable','Zodiak-Variable',
+      'Alpino-Regular','CabinetGrotesk-Regular','Poppins-Regular','Satoshi-Regular','Switzer-Regular','Zodiak-Regular',
       'Oceanwide Semibold','Biennale-Regular','Plakat'
     ];
 
+    const CURATED_PAIRS = [
+      {heading:'Biennale', body:'Satoshi'},
+      {heading:'Alpino', body:'Poppins'},
+      {heading:'Futura', body:'Switzer'},
+      {heading:'Plakat', body:'Alpino'},
+      {heading:'Greycliff CF', body:'Hanken'},
+      {heading:'Oceanwide', body:'Spoof'}
+    ];
+    
     function parseWeightRange(weightText){
       if(!weightText) return {min:400, max:400};
       const t = weightText.trim();
@@ -275,16 +313,6 @@
         document.body.style.fontFamily = `'${f.name}', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial`;
       }
     }
-
-    // Konfigurerade par (basnamn måste matcha familjernas bas)
-    const CURATED_PAIRS = [
-      {heading:'Biennale', body:'Satoshi'},
-      {heading:'ClashDisplay', body:'Switzer'},
-      {heading:'Alpino', body:'Poppins'},
-      {heading:'Zodiak', body:'Switzer'},
-      {heading:'Plakat', body:'Switzer'},
-      {heading:'Oceanwide', body:'Satoshi'}
-    ];
 
     let mode = 'separate'; // 'separate' | 'pairs'
 

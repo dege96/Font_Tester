@@ -1,0 +1,25 @@
+/* Royale Couture webfont-deklarationer */
+@font-face {
+  font-family: 'Royale Couture Sans';
+  src: url('royale-couture-sans.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Royale Couture Script';
+  src: url('royale-couture-script.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Royale Couture Serif';
+  src: url('royale-couture-serif.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+

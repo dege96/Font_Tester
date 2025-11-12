@@ -1,0 +1,235 @@
+/* Media Sans webfont-deklarationer */
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-light-TRIAL-BF63c754772d84c.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-lightitalic-TRIAL-BF63c75478bce93.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-regular-TRIAL-BF63c75479e5ff3.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-italic-TRIAL-BF63c75479eeac6.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-bold-TRIAL-BF63c7546b153ef.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-bolditalic-TRIAL-BF63c7546b5d1a5.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-black-TRIAL-BF63c7546b0dca7.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-blackitalic-TRIAL-BF63c75468a904e.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-ultra-TRIAL-BF63c7547c06a52.otf') format('opentype');
+  font-weight: 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans';
+  src: url('mediasans-ultraitalic-TRIAL-BF63c7547bdfd33.otf') format('opentype');
+  font-weight: 950;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Extended variants */
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-light-TRIAL-BF63c7546b0ec16.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-lightitalic-TRIAL-BF63c7546adbd47.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-regular-TRIAL-BF63c7546b4aef3.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-italic-TRIAL-BF63c7546ad21f5.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-bold-TRIAL-BF63c7546bb2aa0.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-bolditalic-TRIAL-BF63c7546b2a987.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-black-TRIAL-BF63c7546b0baeb.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-blackitalic-TRIAL-BF63c7546add3d0.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-ultra-TRIAL-BF63c7546a99bd5.otf') format('opentype');
+  font-weight: 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans Extended';
+  src: url('mediasansextended-ultraitalic-TRIAL-BF63c7546c55053.otf') format('opentype');
+  font-weight: 950;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* SemiCondensed variants */
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-light-TRIAL-BF63c7547a7aea2.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-lightitalic-TRIAL-BF63c7547ac6b45.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-regular-TRIAL-BF63c75479c7708.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-italic-TRIAL-BF63c75479c5566.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-bold-TRIAL-BF63c75479cdb92.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-bolditalic-TRIAL-BF63c75479db9b0.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-ultra-TRIAL-BF63c75479eb10e.otf') format('opentype');
+  font-weight: 950;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-ultraitalic-TRIAL-BF63c7547c1c856.otf') format('opentype');
+  font-weight: 950;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Media Sans SemiCondensed';
+  src: url('mediasanssemicondensed-blackitalic-TRIAL-BF63c754799870e.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+

@@ -1,0 +1,98 @@
+/* MADE Outer Sans webfont-deklarationer */
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Thin PERSONAL USE.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Light PERSONAL USE.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Regular PERSONAL USE.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Medium PERSONAL USE.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Bold PERSONAL USE.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans';
+  src: url('MADE Outer Sans Black PERSONAL USE.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Outline variants */
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Thin PERSONAL USE.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Light PERSONAL USE.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Regular PERSONAL USE.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Medium PERSONAL USE.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Bold PERSONAL USE.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'MADE Outer Sans Outline';
+  src: url('MADE Outer Sans Outline Black PERSONAL USE.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+

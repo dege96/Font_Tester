@@ -1,0 +1,581 @@
+/* Dexa Pro Sans webfont-deklarationer */
+/* Regular */
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-100-thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-100-thin-italic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-200-extralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-200-extralight-italic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-300-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-300-light-italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-400-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-400-regular-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-500-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-500-medium-italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-600-semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-600-semibold-italic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-700-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-700-bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-800-extrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-800-extrabold-italic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-900-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro';
+  src: url('Fontspring-DEMO-dexapro-900-black-italic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Condensed variants */
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-100-thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-100-thin-italic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-200-extralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-200-extralight-italic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-300-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-300-light-italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-400-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-400-regular-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-500-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-500-medium-italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-600-semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-600-semibold-italic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-700-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-700-bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-800-extrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-800-extrabold-italic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-900-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Condensed';
+  src: url('Fontspring-DEMO-dexapro-condensed-900-black-italic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Expanded variants */
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-100-thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-100-thin-italic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-200-extralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-200-extralight-italic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-300-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-300-light-italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-400-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-400-regular-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-500-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-500-medium-italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-600-semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-600-semibold-italic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-700-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-700-bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-800-extrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-800-extrabold-italic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-900-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Expanded';
+  src: url('Fontspring-DEMO-dexapro-expanded-900-black-italic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Narrow variants */
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-100-thin.otf') format('opentype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-100-thin-italic.otf') format('opentype');
+  font-weight: 100;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-200-extralight.otf') format('opentype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-200-extralight-italic.otf') format('opentype');
+  font-weight: 200;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-300-light.otf') format('opentype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-300-light-italic.otf') format('opentype');
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-400-regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-400-regular-italic.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-500-medium.otf') format('opentype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-500-medium-italic.otf') format('opentype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-600-semibold.otf') format('opentype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-600-semibold-italic.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-700-bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-700-bold-italic.otf') format('opentype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-800-extrabold.otf') format('opentype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-800-extrabold-italic.otf') format('opentype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-900-black.otf') format('opentype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Dexa Pro Narrow';
+  src: url('Fontspring-DEMO-dexapro-narrow-900-black-italic.otf') format('opentype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
