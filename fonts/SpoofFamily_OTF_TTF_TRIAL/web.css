@@ -1,0 +1,50 @@
+/* Webfont-deklarationer för Spoof (trial OTF/TTF) */
+@font-face {
+  font-family: 'Spoof-Thin';
+  src: url('SpoofFamily OTF TTF/Spoof-Thin.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spoof-Light';
+  src: url('SpoofFamily OTF TTF/Spoof-Light.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spoof-Regular';
+  src: url('SpoofFamily OTF TTF/Spoof-Regular.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spoof-Medium';
+  src: url('SpoofFamily OTF TTF/Spoof-Medium.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spoof-Bold';
+  src: url('SpoofFamily OTF TTF/Spoof-Bold.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Spoof-Black';
+  src: url('SpoofFamily OTF TTF/Spoof-Black.otf') format('opentype'),
+       url('SpoofFamily OTF TTF/Spoof-Black.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+

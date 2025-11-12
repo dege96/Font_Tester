@@ -1,0 +1,15 @@
+/* Biennale webfont-deklarationer (OTF demo-filer) */
+@font-face { font-family: 'Biennale-Thin'; src: url('biennale-hair.otf') format('opentype'); font-weight: 100; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Hair'; src: url('biennale-hair.otf') format('opentype'); font-weight: 150; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-UltraLight'; src: url('biennale-ultralight.otf') format('opentype'); font-weight: 200; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Light'; src: url('biennale-light.otf') format('opentype'); font-weight: 300; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Book'; src: url('biennale-book.otf') format('opentype'); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Regular'; src: url('biennale-regular.otf') format('opentype'); font-weight: 450; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Medium'; src: url('biennale-medium.otf') format('opentype'); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Semibold'; src: url('biennale-semibold.otf') format('opentype'); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Bold'; src: url('biennale-bold.otf') format('opentype'); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Heavy'; src: url('biennale-black.otf') format('opentype'); font-weight: 800; font-style: normal; font-display: swap; }
+@font-face { font-family: 'Biennale-Black'; src: url('biennale-heavy.otf') format('opentype'); font-weight: 900; font-style: normal; font-display: swap; }
+
+/* Italics finns också, men undviks i denna demo */
+

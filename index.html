@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fontdemo – @fonts</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Länka in alla webfont-CSS som finns i @fonts -->
+  <link rel="stylesheet" href="fonts/Alpino_Complete/Fonts/WEB/css/alpino.css">
+  <link rel="stylesheet" href="fonts/CabinetGrotesk_Complete/Fonts/WEB/css/cabinet-grotesk.css">
+  <link rel="stylesheet" href="fonts/ClashDisplay_Complete/Fonts/WEB/css/clash-display.css">
+  <link rel="stylesheet" href="fonts/Poppins_Complete/Fonts/WEB/css/poppins.css">
+  <link rel="stylesheet" href="fonts/Satoshi_Complete/Fonts/WEB/css/satoshi.css">
+  <link rel="stylesheet" href="fonts/Switzer_Complete/Fonts/WEB/css/switzer.css">
+  <link rel="stylesheet" href="fonts/Zodiak_Complete/Fonts/WEB/css/zodiak.css">
+  <link rel="stylesheet" href="fonts/oceanwide-webfont/style.css">
+  <link rel="stylesheet" href="fonts/Biennale/web.css">
+
+  <!-- Plakat har ingen separat CSS-fil; bädda in @font-face direkt -->
+  <style>
+  @font-face {
+    font-family: 'Plakat';
+    src:  url('fonts/webfonts_Plakat/Plakat.ttf.woff') format('woff'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.svg#Plakat') format('svg'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.eot'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.eot?#iefix') format('embedded-opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  :root{
+    --sample-size: 24px;
+    --variable-wght: 600;
+    --header-h: 56px;
+    color-scheme: light dark;
+  }
+
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    line-height:1.45;
+  }
+  /* Toppheader (global) */
+  .site-header{ position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 40;
+    background: canvas; border-bottom: 1px solid color-mix(in oklab, CanvasText 15%, transparent); }
+  .site-header .bar{ display:flex; align-items:center; gap:10px; height:100%; padding: 0 12px; }
+  .site-header .title{ font-weight:600; font-size:14px; margin-right:10px }
+  .site-header nav{ display:flex; gap:6px }
+  .site-header a, .site-header button{ appearance:none; -webkit-appearance:none; cursor:pointer; border-radius:999px;
+    border:1px solid color-mix(in oklab, CanvasText 20%, transparent); background:Canvas; color:CanvasText;
+    padding:6px 10px; font-size:13px; text-decoration:none }
+  .site-header .active{ background: color-mix(in oklab, CanvasText 8%, Canvas); }
+
+  header{
+    position:sticky; top: var(--header-h); z-index:1;
+    background: canvas; /* honors color-scheme */
+    border-bottom: 1px solid color-mix(in oklab, CanvasText 15%, transparent);
+    padding:12px 16px;
+  }
+  header h1{ margin:0 0 6px 0; font-size:18px; font-weight:600; }
+  .controls{ display:flex; gap:12px; flex-wrap:wrap; align-items:center; }
+  .controls label{ font-size:13px; opacity:.8 }
+  .controls input[type="text"]{ padding:8px 10px; min-width:280px; }
+  .controls input[type="range"]{ width:180px; }
+
+  main{ padding:16px; }
+  .family{ margin: 18px 0 28px; }
+  .family h2{ font-size:16px; margin:0 0 10px 0; font-weight:700; opacity:.9 }
+  .variants{ display:grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap:8px; }
+  .card{ border:1px solid color-mix(in oklab, CanvasText 15%, transparent); border-radius:10px; padding:10px 12px; }
+  .meta{ display:flex; justify-content:space-between; gap:12px; font-size:12px; opacity:.7; margin-bottom:6px; }
+  .sample{ font-size: var(--sample-size); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .badge{ padding:2px 6px; border-radius:999px; border:1px solid color-mix(in oklab, CanvasText 20%, transparent); font-size:11px; }
+
+  .footer-note{ margin:32px 0 12px; font-size:12px; opacity:.7 }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar">
+      <div class="title">@fonts – Demo</div>
+      <nav>
+        <a href="index.html" class="active">Fonts</a>
+        <a href="hero.html">Separata</a>
+        <a href="hero.html#pairs">Par</a>
+      </nav>
+    </div>
+  </header>
+  <header>
+    <h1>Fontdemo – @fonts</h1>
+    <div class="controls">
+      <label>Text:
+        <input id="textInput" type="text" value="Sphinx of black quartz, judge my vow – ÅÄÖ åäö 0123456789">
+      </label>
+      <label>Storlek: <span id="sizeLabel">24</span>px
+        <input id="sizeRange" type="range" min="10" max="120" step="1" value="24">
+      </label>
+      <label>Variable wght: <span id="wghtLabel">600</span>
+        <input id="wghtRange" type="range" min="100" max="900" step="1" value="600">
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <div id="mount"></div>
+
+    <p class="footer-note">Tips: "Variable wght" påverkar provrader vars font-family slutar med "Variable" eller "VariableItalic".</p>
+  </main>
+
+  <script>
+  (function(){
+    const textInput = document.getElementById('textInput');
+    const sizeRange = document.getElementById('sizeRange');
+    const sizeLabel = document.getElementById('sizeLabel');
+    const wghtRange = document.getElementById('wghtRange');
+    const wghtLabel = document.getElementById('wghtLabel');
+    const mount = document.getElementById('mount');
+
+    // Fallbacklista om CSSOM inte går att läsa (t.ex. vid file://)
+    const FALLBACK_FONT_NAMES = [
+      // Alpino
+      'Alpino-Thin','Alpino-Light','Alpino-Regular','Alpino-Medium','Alpino-Bold','Alpino-Black','Alpino-Variable',
+      // Cabinet Grotesk
+      'CabinetGrotesk-Thin','CabinetGrotesk-Extralight','CabinetGrotesk-Light','CabinetGrotesk-Regular','CabinetGrotesk-Medium','CabinetGrotesk-Bold','CabinetGrotesk-Extrabold','CabinetGrotesk-Black','CabinetGrotesk-Variable',
+      // Clash Display
+      'ClashDisplay-Extralight','ClashDisplay-Light','ClashDisplay-Regular','ClashDisplay-Medium','ClashDisplay-Semibold','ClashDisplay-Bold','ClashDisplay-Variable',
+      
+      // Poppins
+      'Poppins-Thin','Poppins-ThinItalic','Poppins-ExtraLight','Poppins-ExtraLightItalic','Poppins-Light','Poppins-LightItalic','Poppins-Regular','Poppins-Italic','Poppins-Medium','Poppins-MediumItalic','Poppins-SemiBold','Poppins-SemiBoldItalic','Poppins-Bold','Poppins-BoldItalic','Poppins-ExtraBold','Poppins-ExtraBoldItalic','Poppins-Black','Poppins-BlackItalic','Poppins-Variable','Poppins-VariableItalic',
+      // Satoshi
+      'Satoshi-Light','Satoshi-LightItalic','Satoshi-Regular','Satoshi-Italic','Satoshi-Medium','Satoshi-MediumItalic','Satoshi-Bold','Satoshi-BoldItalic','Satoshi-Black','Satoshi-BlackItalic','Satoshi-Variable','Satoshi-VariableItalic',
+      // Switzer
+      'Switzer-Thin','Switzer-ThinItalic','Switzer-Extralight','Switzer-ExtralightItalic','Switzer-Light','Switzer-LightItalic','Switzer-Regular','Switzer-Italic','Switzer-Medium','Switzer-MediumItalic','Switzer-Semibold','Switzer-SemiboldItalic','Switzer-Bold','Switzer-BoldItalic','Switzer-Extrabold','Switzer-ExtraboldItalic','Switzer-Black','Switzer-BlackItalic','Switzer-Variable','Switzer-VariableItalic',
+      // Zodiak
+      'Zodiak-Thin','Zodiak-ThinItalic','Zodiak-Light','Zodiak-LightItalic','Zodiak-Regular','Zodiak-Italic','Zodiak-Bold','Zodiak-BoldItalic','Zodiak-Extrabold','Zodiak-ExtraboldItalic','Zodiak-Black','Zodiak-BlackItalic','Zodiak-Variable','Zodiak-VariableItalic',
+      // Oceanwide (från oceanwide-webfont/style.css)
+      'Oceanwide Semibold','Oceanwide Semibold Oblique',
+      // Biennale
+      'Biennale-Thin','Biennale-Hair','Biennale-UltraLight','Biennale-Light','Biennale-Book','Biennale-Regular','Biennale-Medium','Biennale-Semibold','Biennale-Bold','Biennale-Heavy','Biennale-Black',
+      // Plakat (inbäddad ovan)
+      'Plakat'
+    ];
+
+    function safeGetFontFaces(){
+      const names = [];
+      for(const sheet of Array.from(document.styleSheets)){
+        let rules;
+        try{ rules = sheet.cssRules; }catch(e){ continue; }
+        if(!rules) continue;
+        for(const rule of Array.from(rules)){
+          if(rule.type === CSSRule.FONT_FACE_RULE){
+            let fam = rule.style.getPropertyValue('font-family');
+            if(!fam) continue;
+            fam = fam.trim().replace(/^['\"]|['\"]$/g, '');
+            if(fam) names.push(fam);
+          }
+        }
+      }
+      // Unika, sorterade; vid tomt -> fallback
+      const uniq = Array.from(new Set(names));
+      if(uniq.length === 0){
+        return Array.from(new Set(FALLBACK_FONT_NAMES)).sort((a,b)=> a.localeCompare(b));
+      }
+      return uniq.sort((a,b)=> a.localeCompare(b));
+    }
+
+    function groupByFamily(fontNames){
+      const map = new Map();
+      for(const full of fontNames){
+        // Basnamn = första token före bindestreck eller mellanslag
+        const token = full.split(/[\s-]/)[0];
+        const base = token || full;
+        if(!map.has(base)) map.set(base, []);
+        map.get(base).push(full);
+      }
+      // Sortera varianter med Variable sist
+      for(const [k, arr] of map){
+        arr.sort((a,b)=>{
+          const av = /Variable/.test(a), bv = /Variable/.test(b);
+          if(av !== bv) return av ? 1 : -1;
+          return a.localeCompare(b);
+        });
+        map.set(k, arr);
+      }
+      return Array.from(map.entries()).sort((a,b)=> a[0].localeCompare(b[0]));
+    }
+
+    function render(){
+      const families = groupByFamily(safeGetFontFaces());
+      const frag = document.createDocumentFragment();
+
+      families.forEach(([base, variants])=>{
+        const section = document.createElement('section');
+        section.className = 'family';
+        const h2 = document.createElement('h2');
+        h2.textContent = base;
+        section.appendChild(h2);
+
+        const grid = document.createElement('div');
+        grid.className = 'variants';
+
+        variants.forEach(v =>{
+          const card = document.createElement('div');
+          card.className = 'card';
+
+          const meta = document.createElement('div');
+          meta.className = 'meta';
+          const left = document.createElement('span');
+          left.textContent = v;
+          const right = document.createElement('span');
+          right.className = 'badge';
+          right.textContent = /Variable/.test(v) ? 'variable' : 'static';
+          meta.appendChild(left); meta.appendChild(right);
+
+          const sample = document.createElement('div');
+          sample.className = 'sample';
+          sample.style.fontFamily = `'${v}'`;
+          if(/Variable/.test(v)){
+            sample.style.fontVariationSettings = `'wght' var(--variable-wght)`;
+          }
+          sample.textContent = textInput.value;
+
+          card.appendChild(meta);
+          card.appendChild(sample);
+          grid.appendChild(card);
+        });
+
+        section.appendChild(grid);
+        frag.appendChild(section);
+      });
+
+      mount.replaceChildren(frag);
+    }
+
+    // Bind controls
+    textInput.addEventListener('input', ()=>{
+      document.querySelectorAll('.sample').forEach(el=> el.textContent = textInput.value);
+    });
+    sizeRange.addEventListener('input', ()=>{
+      sizeLabel.textContent = sizeRange.value;
+      document.documentElement.style.setProperty('--sample-size', sizeRange.value + 'px');
+    });
+    wghtRange.addEventListener('input', ()=>{
+      wghtLabel.textContent = wghtRange.value;
+      document.documentElement.style.setProperty('--variable-wght', wghtRange.value);
+    });
+
+    // Init UI
+    sizeLabel.textContent = sizeRange.value;
+    wghtLabel.textContent = wghtRange.value;
+
+    // Fördröj rendering en mikro-tick så att CSS hinner laddas
+    window.requestAnimationFrame(()=> render());
+  })();
+  </script>
+</body>
+</html>
+
+

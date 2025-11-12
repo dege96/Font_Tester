@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hero – @fonts</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+  <!-- Länkar samma CSS som index.html för att tillgängliggöra fonter -->
+  <link rel="stylesheet" href="fonts/Alpino_Complete/Fonts/WEB/css/alpino.css">
+  <link rel="stylesheet" href="fonts/CabinetGrotesk_Complete/Fonts/WEB/css/cabinet-grotesk.css">
+  <link rel="stylesheet" href="fonts/ClashDisplay_Complete/Fonts/WEB/css/clash-display.css">
+  <link rel="stylesheet" href="fonts/Poppins_Complete/Fonts/WEB/css/poppins.css">
+  <link rel="stylesheet" href="fonts/Satoshi_Complete/Fonts/WEB/css/satoshi.css">
+  <link rel="stylesheet" href="fonts/Switzer_Complete/Fonts/WEB/css/switzer.css">
+  <link rel="stylesheet" href="fonts/Zodiak_Complete/Fonts/WEB/css/zodiak.css">
+  <link rel="stylesheet" href="fonts/oceanwide-webfont/style.css">
+  <link rel="stylesheet" href="fonts/SpoofFamily_OTF_TTF_TRIAL/web.css">
+  <link rel="stylesheet" href="fonts/Biennale/web.css">
+  <style>
+  @font-face {
+    font-family: 'Plakat';
+    src:  url('fonts/webfonts_Plakat/Plakat.ttf.woff') format('woff'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.svg#Plakat') format('svg'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.eot'),
+          url('fonts/webfonts_Plakat/Plakat.ttf.eot?#iefix') format('embedded-opentype');
+    font-weight: normal;
+    font-style: normal;
+  }
+
+  :root{ color-scheme: light dark; --panel-w: 240px; --header-h: 56px; --left-w: 240px; --right-w: 240px; }
+  *{ box-sizing: border-box }
+  body{ margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial; }
+  .wrap{ max-width: 1100px; margin: 0 auto; padding: 12px 16px; }
+  .wrap.stretch{ max-width: 1400px; }
+
+  /* Toppheader */
+  .site-header{ position: fixed; inset: 0 0 auto 0; height: var(--header-h); z-index: 40;
+    background: Canvas; border-bottom:1px solid color-mix(in oklab, CanvasText 15%, transparent); }
+  .site-header .bar{ display:flex; align-items:center; gap:10px; height:100%; padding: 0 12px; }
+  .site-header .title{ font-weight:600; font-size:14px; margin-right:10px }
+  .site-header nav{ display:flex; gap:6px }
+  .site-header a, .site-header button{ appearance:none; -webkit-appearance:none; cursor:pointer; border-radius:999px;
+    border:1px solid color-mix(in oklab, CanvasText 20%, transparent); background:Canvas; color:CanvasText;
+    padding:6px 10px; font-size:13px; text-decoration:none }
+  .site-header .active{ background: color-mix(in oklab, CanvasText 8%, Canvas); }
+
+  /* Sidopaneler */
+  .side{ position: fixed; top: var(--header-h); bottom:0; width: var(--panel-w); z-index: 20; overflow:auto; padding: 14px 10px; transition: transform .2s ease; }
+  .side-left{ left:0; border-right:1px solid color-mix(in oklab, CanvasText 15%, transparent);
+    background: linear-gradient(to bottom, color-mix(in oklab, Canvas 92%, CanvasText 0%), transparent 600px);
+  }
+  .side-right{ right:0; border-left:1px solid color-mix(in oklab, CanvasText 15%, transparent);
+    background: linear-gradient(to bottom, color-mix(in oklab, Canvas 92%, CanvasText 0%), transparent 600px);
+  }
+  .side-left.collapsed{ transform: translateX(calc(-1 * (var(--panel-w) + 8px))); }
+  .side-right.collapsed{ transform: translateX(calc(var(--panel-w) + 8px)); }
+  .side h2{ margin: 6px 8px 6px; font-size:12px; text-transform:uppercase; letter-spacing:.06em; opacity:.7 }
+  .weight{ display:flex; align-items:center; gap:8px; padding: 4px 8px 10px }
+  .weight label{ font-size:12px; opacity:.75 }
+  .weight input[type="range"]{ width: 100%; }
+  .list{ display:flex; flex-direction:column; gap:6px; padding: 0 6px 18px; }
+  .item{ cursor:pointer; border:1px solid color-mix(in oklab, CanvasText 15%, transparent); border-radius:10px; padding:10px 10px; background:Canvas; color:CanvasText; text-align:left }
+  .item:hover{ background: color-mix(in oklab, CanvasText 6%, Canvas); }
+  .item.active{ outline:2px solid color-mix(in oklab, CanvasText 35%, transparent) }
+  .item small{ display:block; opacity:.6; font-size:11px }
+
+  /* Innehållsmarginal för paneler */
+  .content{ margin-left: calc(var(--left-w) + 8px); margin-right: calc(var(--right-w) + 8px); margin-top: calc(var(--header-h) + 8px); transition: margin .2s ease; }
+  .content-wide{ max-width: none; }
+  .hero{
+    place-items:center; text-align:center; padding: clamp(60px, 8vh, 120px) 16px clamp(48px, 6vh, 96px);
+    background: radial-gradient(1600px 700px at 50% -10%, color-mix(in oklab, CanvasText 12%, transparent), transparent 60%);
+  }
+  .hero h1{ font-size: clamp(40px, 8vw, 86px); letter-spacing:-0.02em; margin:0 0 10px 0 }
+  .hero p{ font-size: clamp(16px, 2.2vw, 22px); opacity:.85; margin: 0 auto 22px; max-width: 800px }
+  .cta{
+    display:inline-flex; align-items:center; gap:10px; padding:14px 18px; border-radius:12px;
+    background: color-mix(in oklab, CanvasText 10%, Canvas 0%);
+    border:1px solid color-mix(in oklab, CanvasText 20%, transparent);
+    color: CanvasText; text-decoration:none; font-weight: 600;
+    transition: .2s ease; box-shadow: 0 1px 0 color-mix(in oklab, CanvasText 10%, transparent);
+  }
+  .cta:hover{ transform: translateY(-1px); background: color-mix(in oklab, CanvasText 14%, Canvas 0%); }
+  .cta:active{ transform: translateY(0); }
+
+  .hint{ font-size:12px; opacity:.7; margin-top:8px }
+  .grid{ display:grid; grid-template-columns: 1fr 1fr; gap:18px; align-items:start; }
+  @media (max-width: 900px){ .grid{ grid-template-columns: 1fr; } }
+  .panel{ border:1px solid color-mix(in oklab, CanvasText 15%, transparent); border-radius:12px; padding:14px }
+  .panel h2{ margin:0 0 8px 0; font-size:14px; opacity:.9 }
+  .row{ display:flex; gap:10px; align-items:center; flex-wrap:wrap }
+  .spacer{ height:18px }
+
+  /* Panel-toggles */
+  .peek-toggle{ position: fixed; top: calc(var(--header-h) + 6px); z-index: 50; width:28px; height:28px; border-radius:999px;
+    border:1px solid color-mix(in oklab, CanvasText 20%, transparent); background:Canvas; color:CanvasText; cursor:pointer; display:grid; place-items:center;
+    box-shadow: 0 1px 0 color-mix(in oklab, CanvasText 10%, transparent); }
+  .peek-toggle.left{ left: calc(var(--left-w) + 6px); }
+  .peek-toggle.right{ right: calc(var(--right-w) + 6px); }
+  .peek-toggle:hover{ background: color-mix(in oklab, CanvasText 10%, Canvas); }
+
+  /* Redigerbara texter */
+  .editable:focus{ outline:2px dashed color-mix(in oklab, CanvasText 35%, transparent); outline-offset:4px }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="bar wrap">
+      <div class="title">@fonts – Demo</div>
+      <nav>
+        <a href="index.html" id="navFonts">Fonts</a>
+        <button id="navSeparate" type="button" class="active">Separata</button>
+        <button id="navPairs" type="button">Par</button>
+      </nav>
+    </div>
+  </header>
+  <aside class="side side-left">
+    <h2>Rubriker (500–900)</h2>
+    <div class="weight">
+      <label>Vikt: <span id="headWVal">700</span></label>
+      <input id="headW" type="range" min="500" max="900" step="1" value="700">
+    </div>
+    <div id="leftList" class="list"></div>
+  </aside>
+  <aside class="side side-right">
+    <h2>Brödtext (100–500)</h2>
+    <div class="weight">
+      <label>Vikt: <span id="bodyWVal">200</span></label>
+      <input id="bodyW" type="range" min="100" max="500" step="1" value="200">
+    </div>
+    <div id="rightList" class="list"></div>
+  </aside>
+
+  <button id="toggleLeft" class="peek-toggle left" title="Visa/dölj rubrikpanelen" aria-controls="leftList" aria-expanded="true">⟨</button>
+  <button id="toggleRight" class="peek-toggle right" title="Visa/dölj brödtextpanelen" aria-controls="rightList" aria-expanded="true">⟩</button>
+
+  <main class="wrap content content-wide">
+    <section>
+      <div class="hero" id="hero">
+        <div>
+          <h1 id="heroTitle" class="editable" contenteditable="true">En helt vanlig header.</h1>
+          <p id="heroSub" class="editable" contenteditable="true">Den här herosidan låter dig testa rubrik- och brödtexttypsnitt separat. Välj fonter i panelen och se resultatet direkt.</p>
+          <a class="cta" id="heroCta" href="#">Kom igång nu</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script>
+  (function(){
+    // Nav-element för lägesväxling
+    const navSeparate = document.getElementById('navSeparate');
+    const navPairs = document.getElementById('navPairs');
+    // Panel toggles
+    const toggleLeft = document.getElementById('toggleLeft');
+    const toggleRight = document.getElementById('toggleRight');
+    const leftList = document.getElementById('leftList');
+    const rightList = document.getElementById('rightList');
+    const headW = document.getElementById('headW');
+    const headWVal = document.getElementById('headWVal');
+    const bodyW = document.getElementById('bodyW');
+    const bodyWVal = document.getElementById('bodyWVal');
+    const hero = document.getElementById('hero');
+    const heroTitle = document.getElementById('heroTitle');
+    const heroSub = document.getElementById('heroSub');
+    const heroCta = document.getElementById('heroCta');
+
+    const FALLBACK_FONT_NAMES = [
+      'Alpino-Variable','CabinetGrotesk-Variable','ClashDisplay-Variable','Poppins-Variable','Satoshi-Variable','Switzer-Variable','Zodiak-Variable',
+      'Alpino-Regular','CabinetGrotesk-Regular','ClashDisplay-Regular','Poppins-Regular','Satoshi-Regular','Switzer-Regular','Zodiak-Regular',
+      'Oceanwide Semibold','Biennale-Regular','Plakat'
+    ];
+
+    function parseWeightRange(weightText){
+      if(!weightText) return {min:400, max:400};
+      const t = weightText.trim();
+      if(/\d+\s+\d+/.test(t)){
+        const [a,b] = t.split(/\s+/).map(n=> parseInt(n,10));
+        return {min: a||400, max: b||a||400};
+      }
+      const num = parseInt(t,10);
+      if(Number.isFinite(num)) return {min:num, max:num};
+      return {min:400, max:400};
+    }
+
+    function getFontFaces(){
+      const faces = [];
+      for(const sheet of Array.from(document.styleSheets)){
+        let rules; try{ rules = sheet.cssRules; }catch(e){ continue; }
+        if(!rules) continue;
+        for(const r of Array.from(rules)){
+          if(r.type === CSSRule.FONT_FACE_RULE){
+            let fam = r.style.getPropertyValue('font-family');
+            if(!fam) continue;
+            fam = fam.trim().replace(/^[ '\"]|[ '\"]$/g, '');
+            const fontStyle = r.style.getPropertyValue('font-style');
+            if(fontStyle && /italic/i.test(fontStyle)) continue; // exkludera italics
+            const weights = parseWeightRange(r.style.getPropertyValue('font-weight'));
+            faces.push({name: fam, min: weights.min, max: weights.max});
+          }
+        }
+      }
+      if(faces.length === 0){
+        return Array.from(new Set(FALLBACK_FONT_NAMES)).map(n=>({name:n, min:100, max:900}));
+      }
+      const byName = new Map();
+      for(const f of faces){
+        const prev = byName.get(f.name);
+        if(!prev) byName.set(f.name, f);
+        else byName.set(f.name, {name:f.name, min: Math.min(prev.min, f.min), max: Math.max(prev.max, f.max)});
+      }
+      return Array.from(byName.values()).sort((a,b)=> a.name.localeCompare(b.name));
+    }
+
+    function makeItem(face, kind){
+      const el = document.createElement('button');
+      el.type = 'button';
+      el.className = 'item';
+      el.textContent = face.base;
+      // preview-stil sätts senare i renderingen beroende på aktuell slider
+      el.dataset.base = face.base;
+      return el;
+    }
+
+    // Bygg familjer av faces
+    function buildFamilies(faces){
+      const map = new Map();
+      for(const f of faces){
+        const base = f.name.includes('-') ? f.name.split('-')[0] : f.name.split(' ')[0];
+        const rec = map.get(base) || {base, variable:null, faces:[]};
+        if(/Variable/i.test(f.name)){ rec.variable = {...f, base}; }
+        else rec.faces.push({...f, base});
+        map.set(base, rec);
+      }
+      return Array.from(map.values()).sort((a,b)=> a.base.localeCompare(b.base));
+    }
+
+    function chooseDiscreteFaceForWeight(family, weight){
+      if(!family.faces.length) return null;
+      let best = family.faces[0];
+      let bestDist = Math.abs((best.min||best.max)-weight);
+      for(const f of family.faces){
+        const w = f.min === f.max ? f.min : (f.min + f.max)/2;
+        const d = Math.abs(w - weight);
+        if(d < bestDist){ best = f; bestDist = d; }
+      }
+      return best;
+    }
+
+    function applyHeadingFamily(family, weight){
+      if(family.variable){
+        heroTitle.style.fontFamily = `'${family.variable.name}'`;
+        heroCta.style.fontFamily = `'${family.variable.name}'`;
+        heroTitle.style.fontVariationSettings = `'wght' ${weight}`;
+        heroCta.style.fontVariationSettings = `'wght' ${weight}`;
+      } else {
+        const f = chooseDiscreteFaceForWeight(family, weight);
+        heroTitle.style.fontFamily = `'${f.name}'`;
+        heroCta.style.fontFamily = `'${f.name}'`;
+        heroTitle.style.removeProperty('font-variation-settings');
+        heroCta.style.removeProperty('font-variation-settings');
+      }
+    }
+
+    function applyBodyFamily(family, weight){
+      if(family.variable){
+        heroSub.style.fontFamily = `'${family.variable.name}'`;
+        heroSub.style.fontVariationSettings = `'wght' ${weight}`;
+        document.body.style.fontFamily = `'${family.variable.name}', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial`;
+      } else {
+        const f = chooseDiscreteFaceForWeight(family, weight);
+        heroSub.style.fontFamily = `'${f.name}'`;
+        heroSub.style.removeProperty('font-variation-settings');
+        document.body.style.fontFamily = `'${f.name}', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial`;
+      }
+    }
+
+    // Konfigurerade par (basnamn måste matcha familjernas bas)
+    const CURATED_PAIRS = [
+      {heading:'Biennale', body:'Satoshi'},
+      {heading:'ClashDisplay', body:'Switzer'},
+      {heading:'Alpino', body:'Poppins'},
+      {heading:'Zodiak', body:'Switzer'},
+      {heading:'Plakat', body:'Switzer'},
+      {heading:'Oceanwide', body:'Satoshi'}
+    ];
+
+    let mode = 'separate'; // 'separate' | 'pairs'
+
+    function init(){
+      const faces = getFontFaces();
+      const families = buildFamilies(faces);
+      // Oceanwide och Plakat ska behandlas som rubriktypsnitt (inte brödtext)
+      const HEADER_ONLY_BASES = new Set(['Oceanwide','Plakat']);
+      const headingFamilies = families.filter(f => HEADER_ONLY_BASES.has(f.base) || (f.variable && f.variable.max >= 500) || f.faces.some(x => x.max >= 500));
+      const bodyFamilies = families.filter(f => !HEADER_ONLY_BASES.has(f.base) && ((f.variable && f.variable.min <= 500) || f.faces.some(x => x.min <= 500)));
+      const byBase = new Map(families.map(f => [f.base, f]));
+
+      let selectedHeading = null;
+      let selectedBody = null;
+
+      // Panel-collapsing
+      let leftCollapsed = false;
+      let rightCollapsed = false;
+      function updateLayout(){
+        document.documentElement.style.setProperty('--left-w', leftCollapsed ? '0px' : 'var(--panel-w)');
+        document.documentElement.style.setProperty('--right-w', rightCollapsed ? '0px' : 'var(--panel-w)');
+        document.querySelector('.side-left').classList.toggle('collapsed', leftCollapsed);
+        document.querySelector('.side-right').classList.toggle('collapsed', rightCollapsed);
+        toggleLeft.setAttribute('aria-expanded', String(!leftCollapsed));
+        toggleRight.setAttribute('aria-expanded', String(!rightCollapsed));
+        toggleLeft.textContent = leftCollapsed ? '⟩' : '⟨';
+        toggleRight.textContent = rightCollapsed ? '⟨' : '⟩';
+        const mainWrap = document.querySelector('main.wrap');
+        const bothHidden = leftCollapsed && rightCollapsed;
+        mainWrap.classList.toggle('stretch', bothHidden);
+      }
+      toggleLeft.addEventListener('click', ()=>{ leftCollapsed = !leftCollapsed; updateLayout(); });
+      toggleRight.addEventListener('click', ()=>{ rightCollapsed = !rightCollapsed; updateLayout(); });
+
+      function renderLists(){
+        const hWeight = parseInt(headW.value,10);
+        const bWeight = parseInt(bodyW.value,10);
+        headWVal.textContent = hWeight;
+        bodyWVal.textContent = bWeight;
+
+        leftList.replaceChildren();
+        if(mode === 'separate'){
+          headingFamilies.forEach(fam =>{
+            const item = makeItem({base:fam.base}, 'heading');
+            if(fam.variable){
+              item.style.fontFamily = `'${fam.variable.name}'`;
+              item.style.fontVariationSettings = `'wght' ${hWeight}`;
+            } else {
+              const df = chooseDiscreteFaceForWeight(fam, hWeight);
+              if(df) item.style.fontFamily = `'${df.name}'`;
+            }
+            if(selectedHeading && selectedHeading.base === fam.base) item.classList.add('active');
+            item.addEventListener('click', ()=>{
+              selectedHeading = fam;
+              leftList.querySelectorAll('.item').forEach(n=> n.classList.remove('active'));
+              item.classList.add('active');
+              applyHeadingFamily(fam, hWeight);
+            });
+            leftList.appendChild(item);
+          });
+        } else {
+          // Pairs-läge: visa förvalda kombinationer
+          CURATED_PAIRS.forEach(pair =>{
+            const famH = byBase.get(pair.heading);
+            const famB = byBase.get(pair.body);
+            if(!famH || !famB) return;
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'item';
+            const lineH = document.createElement('div');
+            lineH.textContent = pair.heading;
+            if(famH.variable){
+              lineH.style.fontFamily = `'${famH.variable.name}'`;
+              lineH.style.fontVariationSettings = `'wght' ${hWeight}`;
+            }else{
+              const dfh = chooseDiscreteFaceForWeight(famH, hWeight); if(dfh) lineH.style.fontFamily = `'${dfh.name}'`;
+            }
+            const lineB = document.createElement('small');
+            lineB.textContent = `+ ${pair.body}`;
+            if(famB.variable){
+              lineB.style.fontFamily = `'${famB.variable.name}'`;
+              lineB.style.fontVariationSettings = `'wght' ${bWeight}`;
+            }else{
+              const dfb = chooseDiscreteFaceForWeight(famB, bWeight); if(dfb) lineB.style.fontFamily = `'${dfb.name}'`;
+            }
+            btn.appendChild(lineH);
+            btn.appendChild(lineB);
+            const isActive = selectedHeading && selectedBody && selectedHeading.base===famH.base && selectedBody.base===famB.base;
+            if(isActive) btn.classList.add('active');
+            btn.addEventListener('click', ()=>{
+              selectedHeading = famH; selectedBody = famB;
+              leftList.querySelectorAll('.item').forEach(n=> n.classList.remove('active'));
+              btn.classList.add('active');
+              applyHeadingFamily(famH, hWeight);
+              applyBodyFamily(famB, bWeight);
+            });
+            leftList.appendChild(btn);
+          });
+        }
+
+        rightList.replaceChildren();
+        bodyFamilies.forEach(fam =>{
+          const item = makeItem({base:fam.base}, 'body');
+          if(fam.variable){
+            item.style.fontFamily = `'${fam.variable.name}'`;
+            item.style.fontVariationSettings = `'wght' ${bWeight}`;
+          } else {
+            const df = chooseDiscreteFaceForWeight(fam, bWeight);
+            if(df) item.style.fontFamily = `'${df.name}'`;
+          }
+          if(selectedBody && selectedBody.base === fam.base) item.classList.add('active');
+          item.addEventListener('click', ()=>{
+            selectedBody = fam;
+            rightList.querySelectorAll('.item').forEach(n=> n.classList.remove('active'));
+            item.classList.add('active');
+            applyBodyFamily(fam, bWeight);
+          });
+          rightList.appendChild(item);
+        });
+      }
+
+      // init standardval
+      selectedHeading = headingFamilies[0] || null;
+      selectedBody = bodyFamilies[0] || null;
+      renderLists();
+      if(selectedHeading) applyHeadingFamily(selectedHeading, parseInt(headW.value,10));
+      if(selectedBody) applyBodyFamily(selectedBody, parseInt(bodyW.value,10));
+      updateLayout();
+
+      headW.addEventListener('input', ()=>{ renderLists(); if(selectedHeading) applyHeadingFamily(selectedHeading, parseInt(headW.value,10)); });
+      bodyW.addEventListener('input', ()=>{ renderLists(); if(selectedBody) applyBodyFamily(selectedBody, parseInt(bodyW.value,10)); });
+
+      // Nav-händelser för lägesväxling
+      function setMode(next){
+        mode = next;
+        navSeparate.classList.toggle('active', mode==='separate');
+        navPairs.classList.toggle('active', mode==='pairs');
+        renderLists();
+      }
+      navSeparate.addEventListener('click', ()=> setMode('separate'));
+      navPairs.addEventListener('click', ()=> setMode('pairs'));
+    }
+
+    window.requestAnimationFrame(init);
+  })();
+  </script>
+</body>
+</html>
+
+
